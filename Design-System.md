@@ -48,7 +48,7 @@ Colours are based on the [British Columbia DevHub Design System Colour Palette](
 
 Button components are provided in three default styles, with or without icons. Icons may be used if the imagery clearly describes the action, but should only be used if there is a clear relation between the icon chosen and resulting action. Primary style is intended for default journey patterns or main action choices, typically only used once per page or area within a page, such as a grouping of buttons. Secondary style is intended for supporting action choices. A button can also be disabled to prevent its use and is greyed out. A danger button is intended for actions with impactful consequences, such as deletion. A danger button can be styled in full colour like a primary button for the most dire consequences, such as permanent deletion.
 
-* [British Columbia DevHub Design System](https://developer.gov.bc.ca/Design-System/About-the-Design-System) offers further guidance on buttons:
+[British Columbia DevHub Design System](https://developer.gov.bc.ca/Design-System/About-the-Design-System) offers further guidance on buttons:
 * [Primary Button](https://developer.gov.bc.ca/Design-System/Primary-Button)
 * [Secondary Button](https://developer.gov.bc.ca/Design-System/Secondary-Button)
 * [Disabled Button](https://developer.gov.bc.ca/Design-System/Disabled-Button)
